@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix AI\u0026HARDWARE ",
+  "description": "Autonomous subterranean digital Measurement, Reporting, and Verification (dMRV) platform capturing microbial electron flux, ZK-SNARK carbon proofs, and smallholder farmer UPI payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
